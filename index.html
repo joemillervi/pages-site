@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Test page</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { font-family: system-ui, sans-serif; max-width: 36rem; margin: 15vh auto; padding: 0 1.5rem; line-height: 1.6; }
+  h1 { font-size: 2.25rem; margin-bottom: .25rem; }
+  .ok { display: inline-block; padding: .2rem .6rem; border-radius: 999px; background: #1a7f37; color: #fff; font-size: .85rem; }
+  code { font-size: .9em; }
+  button { font: inherit; padding: .4rem .9rem; border-radius: .4rem; border: 1px solid currentColor; background: none; cursor: pointer; }
+</style>
+</head>
+<body>
+  <span class="ok">GitHub Pages is working</span>
+  <h1>Test page</h1>
+  <p>Deployed from a cloud Claude Code session.</p>
+  <p>Loaded at <code id="t"></code></p>
+  <p><button id="b">Click me</button> <span id="n">0</span> clicks</p>
+  <script>
+    document.getElementById('t').textContent = new Date().toLocaleString();
+    let c = 0; const n = document.getElementById('n');
+    document.getElementById('b').onclick = () => n.textContent = ++c;
+  </script>
+</body>
+</html>
